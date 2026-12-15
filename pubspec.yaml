@@ -1,0 +1,52 @@
+name: pixel_compact
+description: تطبيق احترافي لضغط الصور وتحويلها إلى PDF ومسحها ضوئياً (ماسح مستندات) بواجهة عربية متكاملة وقسم محفوظات الملفات المضغوطة والمحولة.
+publish_to: "none"
+version: 1.6.0+8
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.5.3
+  image_picker: ^1.1.2
+  file_picker: ^10.1.0
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  provider: ^6.1.5
+  image: ^4.3.0
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  share_plus: ^10.1.4
+  uuid: ^4.5.1
+  gal: ^2.3.1
+  http: ^1.5.0
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  assets:
+    - assets/factory/
+  uses-material-design: true
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Cairo-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+
+flutter_launcher_icons:
+  image_path: "assets/icon/app_icon.png"
+  android: true
+  ios: true
